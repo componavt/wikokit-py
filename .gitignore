@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/ai-notes
+
+# Local Wikimedia dumps and parser runs
+/data/dumps/
+/work/
